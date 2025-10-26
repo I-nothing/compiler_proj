@@ -9,7 +9,6 @@ import java.io.FileInputStream;
 public class Main {
     public static void main(String[] args) throws Exception {
          Lexer lexer = new Lexer(System.in);
-//        Lexer lexer = new Lexer(inputStream);
 
         for (int i = 0; true; i += 1) {
             Token token = lexer.next_token();
